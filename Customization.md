@@ -65,6 +65,13 @@ All the recipes can be overwritten using Minecraft's data pack system.
 ```
 *This disables the recipe outcome for **Totem of Dying***
 
+## Data pack example
+A full and ready to use example can be downloaded from [Deaths-Wish-Datapack-Example](https://github.com/gaycookie/Deaths-Wish-Datapack-Example)  
+In this repository I have placed the two examples from this page.  
+
+Feel free to give it your own swirl and go nuts.  
+It's all up to you how you use it.
+
 ***
 
-**More information, examples and an example data pack will follow as soon as possible!**
+**More information and examples will follow as soon as possible!**
