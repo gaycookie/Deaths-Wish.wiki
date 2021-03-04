@@ -11,3 +11,60 @@ This list can be outdated, if that is the case feel free to ask me to update it.
 | scroll_of_demise_recipe | deaths_wish | scroll_of_demise |
 
 *As of version 1.1.0*
+
+## Overwrite using Datapacks
+All the recipes can be overwritten using Minecraft's data pack system.  
+> Data packs can be used to add or modify functions, loot tables, world structures, advancements, recipes, tags, dimensions and predicates.
+
+**If you never done this before, I highly recommend you to visit [this](https://minecraft.gamepedia.com/Tutorials/Creating_a_data_pack) page before you continue.**  
+
+***
+
+#### Change a crafting recipe
+```json
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "TTT", "#X#", "#R#" ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "#": {
+      "item": "minecraft:cobblestone"
+    },
+    "T": {
+      "tag": "minecraft:planks"
+    },
+    "X": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "deaths_wish:potion_of_demise",
+    "count": 1
+  }
+}
+```
+*This changes the recipe for **Potions of Demise***
+
+#### Disable a recipe
+```json
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "###", "#T#", "###" ],
+  "key": {
+    "#": {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    "T": {
+      "tag": "minecraft:totem_of_undying"
+    }
+  },
+  "result": {}
+}
+```
+*This disables the recipe outcome for **Totem of Dying***
+
+***
+
+**More information, examples and an example data pack will follow as soon as possible!**
