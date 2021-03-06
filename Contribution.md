@@ -11,7 +11,7 @@
 #### Dont's
 - Request a Pull Request without making sure all keys/values are present and provided. 
 - Change the `key` of the entries (example: `"enchantment.deaths_wish.soul_absorb": `).
-- Use personal idea's or totally not accurate translations.
+- Use personal ideas or totally not accurate translations.
 - Not taking this seriously.
 
 #### Extra
