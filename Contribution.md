@@ -39,7 +39,7 @@ The below JSON file can be found at [here](https://github.com/gaycookie/Deaths-W
   "item.deaths_wish.block_of_undying.tooltip2": "§6Charges left:§r §e%s§r"
 }
 ```
-*as of version 1.3.3, always make sure to check the original inside the repository*
+*as of version 1.3.6, always make sure to check the original inside the repository*
 
 ## Code contribution
 *More on this will follow*
